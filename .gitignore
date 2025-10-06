@@ -1,0 +1,11 @@
+data/
+copy/
+old_code/
+results_first_step/
+results_second_step/
+figures/
+logs/
+scripts/
+texts/
+.venv
+*.py
